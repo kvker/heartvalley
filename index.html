@@ -1,26 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="theme-color" content="#314d79" />
-    <title>心之谷 Heart Valley</title>
+    <title>Heart Valley</title>
     <link rel="icon" href="data:," />
-    <script type="module" crossorigin src="./assets/index-DXp5VXhb.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-zOupN4Px.css">
+    <script type="module" crossorigin src="./assets/index-BNTAx8uY.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BcqIXnpq.css">
   </head>
   <body>
     <canvas id="game"></canvas>
-    <div id="loading">加载中…</div>
+    <div id="loading">Loading…</div>
+    <button id="settings-btn" type="button" aria-label="Settings" aria-haspopup="dialog">
+      <span class="gear" aria-hidden="true">⚙</span><span id="settings-btn-label">Settings</span>
+    </button>
     <div id="rotate-gate">
-      <div class="rg-icon">⟳</div>
-      <div class="rg-title">请横屏游玩</div>
-      <div class="rg-sub">Rotate your device to landscape</div>
+      <div class="rg-icon" aria-hidden="true">⟳</div>
+      <div class="rg-title" id="rg-title">Rotate your device</div>
+      <div class="rg-sub" id="rg-sub">Please hold your device in landscape</div>
+    </div>
+    <div id="settings-modal" class="hidden" role="dialog" aria-modal="true" aria-labelledby="sm-title">
+      <div class="sm-backdrop" data-close="1"></div>
+      <div class="sm-card">
+        <div class="sm-head">
+          <h2 id="sm-title">Settings</h2>
+          <button id="sm-close" class="sm-x" type="button" aria-label="Close">×</button>
+        </div>
+        <div class="sm-row">
+          <span id="sm-lang-label">Language</span>
+          <div class="sm-seg" role="group" aria-label="Language">
+            <button id="lang-en" type="button">English</button>
+            <button id="lang-zh" type="button">中文</button>
+          </div>
+        </div>
+        <div class="sm-foot" id="sm-hint">Any key or tap to start. A / D or ← / → moves the spring platform.</div>
+      </div>
     </div>
     <div id="touch" class="hidden">
-      <button id="btn-left" class="tbtn" aria-label="向左移动">◀</button>
-      <button id="btn-right" class="tbtn" aria-label="向右移动">▶</button>
+      <button id="btn-left" class="tbtn" aria-label="Move left">◀</button>
+      <button id="btn-right" class="tbtn" aria-label="Move right">▶</button>
     </div>
     <div id="kbd-hint">A / D · ← / →</div>
   </body>

@@ -1,8 +1,8 @@
-# 心之谷 Heart Valley — H5 复刻版
+# Heart Valley — H5 Replica
 
-静态站点（由 `mine-daodun--acw/projects/heartvalley/dist` 构建产物部署）。
+Static site built from `mine-daodun--acw/projects/heartvalley/dist`.
 
-- 在线游玩：https://kvker.github.io/heartvalley/
-- 桌面：任意键开始；`A / D` 或 `← / →` 移动弹簧平台。
-- 移动端：只支持横屏，触屏 ◀ ▶ 按住移动。
-- 语言：默认跟随浏览器，`?lang=zh` / `?lang=en` 可强制。
+- Play: https://kvker.github.io/heartvalley/
+- Desktop: any key or click to start; `A / D` or `← / →` moves the spring platform.
+- Mobile: landscape only; hold the on-screen ◀ ▶ buttons.
+- Language: English by default; open **Settings** (top-right) to switch between English and 中文. `?lang=zh` / `?lang=en` overrides for a session.
