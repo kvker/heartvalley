@@ -7,8 +7,8 @@
     <meta name="theme-color" content="#314d79" />
     <title>Heart Valley</title>
     <link rel="icon" href="data:," />
-    <script type="module" crossorigin src="./assets/index-D9J3hfYL.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BTwz32uq.css">
+    <script type="module" crossorigin src="./assets/index-Cz6yjy7n.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-HRvvZ4ZQ.css">
   </head>
   <body>
     <canvas id="game"></canvas>
@@ -40,6 +40,18 @@
           <button id="sm-restart-game" class="sm-restart sm-restart-game" type="button">Restart game</button>
         </div>
         <div class="sm-foot" id="sm-hint">Any key or tap to start. A / D or ← / → moves the spring platform.</div>
+      </div>
+    </div>
+    <div id="progress-modal" class="hidden" role="dialog" aria-modal="true" aria-labelledby="pm-title">
+      <div class="pm-backdrop"></div>
+      <div class="sm-card pm-card">
+        <h2 id="pm-title">Continue your journey?</h2>
+        <p class="pm-desc" id="pm-desc"></p>
+        <div class="pm-actions">
+          <button id="pm-continue" class="sm-restart sm-restart-game" type="button">Continue</button>
+          <button id="pm-new" class="sm-restart" type="button">New Game</button>
+        </div>
+        <div class="sm-foot" id="pm-foot">Starting a new game will clear saved progress.</div>
       </div>
     </div>
     <div id="touch" class="hidden">
